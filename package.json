@@ -103,6 +103,7 @@
     "directories": {
       "output": "release"
     },
+    "beforePack": "./scripts/check-config-before-pack.js",
     "electronLanguages": [
       "en-US"
     ],
